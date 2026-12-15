@@ -20,7 +20,7 @@ jobs:
     - name: Checkout source
       uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
     - name: Setup node
-      uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
       with:
         node-version: 22
         cache: npm
@@ -28,7 +28,7 @@ jobs:
       run: npm ci
     - name: Build sigstore-js
       run: npm run build
-    - uses: sigstore/sigstore-conformance@21533cde107c734ebc153c3e3a24d75fc9811a36 # v0.0.29
+    - uses: sigstore/sigstore-conformance@63382bb64ff1050926b7d86b859be95f61995938 # v0.0.30
       with:
         entrypoint: ${{ github.workspace }}/packages/conformance/bin/run
 
@@ -39,7 +39,7 @@ jobs:
     - name: Checkout source
       uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
     - name: Setup node
-      uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
       with:
         node-version: 22
         cache: npm
@@ -47,7 +47,7 @@ jobs:
       run: npm ci
     - name: Build sigstore-js
       run: npm run build
-    - uses: sigstore/sigstore-conformance@21533cde107c734ebc153c3e3a24d75fc9811a36 # v0.0.29
+    - uses: sigstore/sigstore-conformance@63382bb64ff1050926b7d86b859be95f61995938 # v0.0.30
       with:
         entrypoint: ${{ github.workspace }}/packages/conformance/bin/run
         environment: staging
